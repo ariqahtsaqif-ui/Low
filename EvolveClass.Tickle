@@ -28,7 +28,7 @@
     <style>
         /* --- VARIABEL WARNA EMAS & LAUT --- */
         :root {
-            --gold-light: #fcf6ba;
+            --gold-light: #fcf6ba;  
             --gold-main: #d4af37;
             --gold-dark: #aa771c;
             --ocean-dark: #020b14;
